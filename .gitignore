@@ -1,0 +1,13 @@
+# Abaikan folder berat node_modules
+node_modules/
+dist/
+build/
+
+# Abaikan file sistem & cache python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Abaikan file rahasia (API KEY JANGAN DI-UPLOAD)
+.env
+.DS_Store
